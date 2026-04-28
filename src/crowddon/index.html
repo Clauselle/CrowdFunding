@@ -1,0 +1,118 @@
+<!-- "Visual Paradigm: DO NOT MODIFY THIS FILE!"
+
+This is an automatic generated file. It will be regenerated every time 
+you generate persistence class.
+
+Modifying its content may cause the program not work, or your work may lost.-->
+
+<!-- Licensee: 
+License Type: Purchased-->
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CrowdDon | Plateforme de Crowdfunding</title>
+    <!-- Tailwind CSS -->
+        <link href="assets/tailwind.min.css" rel="stylesheet">
+    <style>
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <div class="container mx-auto px-4 py-8">
+        <!-- Header -->
+        <header class="text-center mb-12">
+            <div class="max-w-3xl mx-auto">
+                <h1 class="text-4xl font-bold text-gray-800 mb-4">Bienvenue sur CrowdDon</h1>
+                <p class="text-lg text-gray-600">Plateforme de crowdfunding pour soutenir les projets innovants</p>
+            </div>
+        </header>
+
+        <!-- Main Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8 max-w-6xl mx-auto">
+            <!-- Utilisateurs Card -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover border border-blue-100">
+                <div class="bg-blue-600 px-6 py-4">
+                    <h2 class="text-xl font-semibold text-white">Gestion des Utilisateurs</h2>
+                </div>
+                <div class="p-6">
+                    <div class="space-y-4">
+                        <a href="utilisateur.jsp" class="block w-full px-6 py-3 bg-blue-50 text-blue-700 rounded-lg hover:bg-blue-100 transition-colors text-center font-medium">
+                            Créer/Modifier un utilisateur
+                        </a>
+                        <a href="utilisateurList.jsp" class="block w-full px-6 py-3 bg-blue-100 text-blue-800 rounded-lg hover:bg-blue-200 transition-colors text-center font-medium">
+                            Liste des utilisateurs
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projets Card -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover border border-green-100">
+                <div class="bg-green-600 px-6 py-4">
+                    <h2 class="text-xl font-semibold text-white">Gestion des Projets</h2>
+                </div>
+                <div class="p-6">
+                    <div class="space-y-4">
+                        <a href="projet.jsp" class="block w-full px-6 py-3 bg-green-50 text-green-700 rounded-lg hover:bg-green-100 transition-colors text-center font-medium">
+                            Créer/Modifier un projet
+                        </a>
+                        <a href="projetList.jsp" class="block w-full px-6 py-3 bg-green-100 text-green-800 rounded-lg hover:bg-green-200 transition-colors text-center font-medium">
+                            Liste des projets
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Dons Card -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover border border-purple-100">
+                <div class="bg-purple-600 px-6 py-4">
+                    <h2 class="text-xl font-semibold text-white">Gestion des Dons</h2>
+                </div>
+                <div class="p-6">
+                    <div class="space-y-4">
+                        <a href="don.jsp" class="block w-full px-6 py-3 bg-purple-50 text-purple-700 rounded-lg hover:bg-purple-100 transition-colors text-center font-medium">
+                            Enregistrer un don
+                        </a>
+                        <a href="donList.jsp" class="block w-full px-6 py-3 bg-purple-100 text-purple-800 rounded-lg hover:bg-purple-200 transition-colors text-center font-medium">
+                            Historique des dons
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Catégories Card -->
+            <div class="bg-white rounded-xl shadow-md overflow-hidden card-hover border border-yellow-100">
+                <div class="bg-yellow-500 px-6 py-4">
+                    <h2 class="text-xl font-semibold text-white">Gestion des Catégories</h2>
+                </div>
+                <div class="p-6">
+                    <div class="space-y-4">
+                        <a href="categorie.jsp" class="block w-full px-6 py-3 bg-yellow-50 text-yellow-700 rounded-lg hover:bg-yellow-100 transition-colors text-center font-medium">
+                            Créer/Modifier une catégorie
+                        </a>
+                        <a href="categorieList.jsp" class="block w-full px-6 py-3 bg-yellow-100 text-yellow-800 rounded-lg hover:bg-yellow-200 transition-colors text-center font-medium">
+                            Liste des catégories
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <footer class="mt-16 text-center text-gray-500 text-sm">
+            <div class="max-w-2xl mx-auto border-t border-gray-200 pt-8">
+                <p>Système de gestion CrowdDon &copy; <%= java.time.Year.now().getValue() %></p>
+                <p class="mt-2">Plateforme de crowdfunding pour projets innovants</p>
+            </div>
+        </footer>
+    </div>
+</body>
+</html>
